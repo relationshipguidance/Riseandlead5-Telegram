@@ -2328,5 +2328,15 @@
     "pillar": "Career",
     "message_id": 270,
     "published_at": "2026-11-29T16:12:56.526209+05:30"
+  },
+  {
+    "key": "2026-11-29_framework",
+    "date": "2026-11-29",
+    "slot": "11:00",
+    "format": "framework",
+    "topic": "visibility",
+    "pillar": "Career",
+    "message_id": 271,
+    "published_at": "2026-11-29T19:59:21.714010+05:30"
   }
 ]

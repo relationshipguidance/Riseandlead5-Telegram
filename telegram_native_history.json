@@ -2348,5 +2348,15 @@
     "pillar": "Leadership",
     "message_id": 272,
     "published_at": "2026-11-29T22:35:27.506042+05:30"
+  },
+  {
+    "key": "2026-11-30_morning_insight",
+    "date": "2026-11-30",
+    "slot": "08:00",
+    "format": "insight",
+    "topic": "confidence",
+    "pillar": "Mindset",
+    "message_id": 273,
+    "published_at": "2026-11-30T17:26:52.017356+05:30"
   }
 ]

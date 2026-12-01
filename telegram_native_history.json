@@ -2368,5 +2368,15 @@
     "pillar": "Career",
     "message_id": 274,
     "published_at": "2026-11-30T22:49:49.857758+05:30"
+  },
+  {
+    "key": "2026-12-01_morning_insight",
+    "date": "2026-12-01",
+    "slot": "08:00",
+    "format": "insight",
+    "topic": "influence",
+    "pillar": "Leadership",
+    "message_id": 275,
+    "published_at": "2026-12-01T11:03:32.739311+05:30"
   }
 ]

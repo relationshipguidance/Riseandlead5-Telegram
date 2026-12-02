@@ -2398,5 +2398,15 @@
     "pillar": "Career",
     "message_id": 277,
     "published_at": "2026-12-02T15:17:54.070623+05:30"
+  },
+  {
+    "key": "2026-12-02_executive_perspective",
+    "date": "2026-12-02",
+    "slot": "14:00",
+    "format": "perspective",
+    "topic": "visibility",
+    "pillar": "Career",
+    "message_id": 278,
+    "published_at": "2026-12-02T18:25:35.611746+05:30"
   }
 ]

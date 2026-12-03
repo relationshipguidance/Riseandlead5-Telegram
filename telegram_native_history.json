@@ -2418,5 +2418,15 @@
     "pillar": "Mindset",
     "message_id": 279,
     "published_at": "2026-12-03T10:58:56.462174+05:30"
+  },
+  {
+    "key": "2026-12-03_framework",
+    "date": "2026-12-03",
+    "slot": "11:00",
+    "format": "framework",
+    "topic": "career_transition",
+    "pillar": "Career",
+    "message_id": 280,
+    "published_at": "2026-12-03T16:02:00.224242+05:30"
   }
 ]

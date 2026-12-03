@@ -2438,5 +2438,15 @@
     "pillar": "Workplace Reality",
     "message_id": 281,
     "published_at": "2026-12-03T19:40:19.525378+05:30"
+  },
+  {
+    "key": "2026-12-03_workplace_reality",
+    "date": "2026-12-03",
+    "slot": "17:30",
+    "format": "workplace",
+    "topic": "communication",
+    "pillar": "Leadership",
+    "message_id": 282,
+    "published_at": "2026-12-03T22:32:42.206440+05:30"
   }
 ]

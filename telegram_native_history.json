@@ -2458,5 +2458,15 @@
     "pillar": "Workplace Reality",
     "message_id": 283,
     "published_at": "2026-12-04T08:52:44.351613+05:30"
+  },
+  {
+    "key": "2026-12-04_framework",
+    "date": "2026-12-04",
+    "slot": "11:00",
+    "format": "framework",
+    "topic": "promotion_readiness",
+    "pillar": "Career",
+    "message_id": 284,
+    "published_at": "2026-12-04T11:47:29.137128+05:30"
   }
 ]

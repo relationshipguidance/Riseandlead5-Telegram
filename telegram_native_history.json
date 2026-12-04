@@ -2468,5 +2468,15 @@
     "pillar": "Career",
     "message_id": 284,
     "published_at": "2026-12-04T11:47:29.137128+05:30"
+  },
+  {
+    "key": "2026-12-04_executive_perspective",
+    "date": "2026-12-04",
+    "slot": "14:00",
+    "format": "perspective",
+    "topic": "leadership_identity",
+    "pillar": "Mindset",
+    "message_id": 285,
+    "published_at": "2026-12-04T22:47:06.382573+05:30"
   }
 ]

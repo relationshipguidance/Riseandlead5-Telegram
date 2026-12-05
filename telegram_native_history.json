@@ -2498,5 +2498,15 @@
     "pillar": "Mindset",
     "message_id": 287,
     "published_at": "2026-12-05T20:08:53.983355+05:30"
+  },
+  {
+    "key": "2026-12-05_executive_perspective",
+    "date": "2026-12-05",
+    "slot": "14:00",
+    "format": "perspective",
+    "topic": "resilience",
+    "pillar": "Mindset",
+    "message_id": 288,
+    "published_at": "2026-12-05T22:54:31.134689+05:30"
   }
 ]

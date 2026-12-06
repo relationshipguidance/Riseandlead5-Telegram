@@ -2508,5 +2508,15 @@
     "pillar": "Mindset",
     "message_id": 288,
     "published_at": "2026-12-05T22:54:31.134689+05:30"
+  },
+  {
+    "key": "2026-12-06_morning_insight",
+    "date": "2026-12-06",
+    "slot": "08:00",
+    "format": "insight",
+    "topic": "career_positioning",
+    "pillar": "Career",
+    "message_id": 289,
+    "published_at": "2026-12-06T16:07:51.759695+05:30"
   }
 ]

@@ -2548,5 +2548,15 @@
     "pillar": "Career",
     "message_id": 292,
     "published_at": "2026-12-07T17:19:46.592536+05:30"
+  },
+  {
+    "key": "2026-12-07_framework",
+    "date": "2026-12-07",
+    "slot": "11:00",
+    "format": "framework",
+    "topic": "confidence",
+    "pillar": "Mindset",
+    "message_id": 293,
+    "published_at": "2026-12-07T22:57:38.688655+05:30"
   }
 ]

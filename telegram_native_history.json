@@ -2608,5 +2608,15 @@
     "pillar": "Mindset",
     "message_id": 298,
     "published_at": "2026-12-10T11:01:47.833564+05:30"
+  },
+  {
+    "key": "2026-12-10_framework",
+    "date": "2026-12-10",
+    "slot": "11:00",
+    "format": "framework",
+    "topic": "visibility",
+    "pillar": "Career",
+    "message_id": 299,
+    "published_at": "2026-12-10T22:30:19.731845+05:30"
   }
 ]

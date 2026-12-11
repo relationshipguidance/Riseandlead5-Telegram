@@ -2638,5 +2638,15 @@
     "pillar": "Career",
     "message_id": 302,
     "published_at": "2026-12-11T12:59:04.442096+05:30"
+  },
+  {
+    "key": "2026-12-11_executive_perspective",
+    "date": "2026-12-11",
+    "slot": "14:00",
+    "format": "perspective",
+    "topic": "executive_presence",
+    "pillar": "Leadership",
+    "message_id": 303,
+    "published_at": "2026-12-11T23:56:01.910106+05:30"
   }
 ]

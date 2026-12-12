@@ -2668,5 +2668,15 @@
     "pillar": "Leadership",
     "message_id": 305,
     "published_at": "2026-12-12T12:54:41.390168+05:30"
+  },
+  {
+    "key": "2026-12-12_executive_perspective",
+    "date": "2026-12-12",
+    "slot": "14:00",
+    "format": "perspective",
+    "topic": "stakeholder_management",
+    "pillar": "Leadership",
+    "message_id": 306,
+    "published_at": "2026-12-12T22:34:08.153801+05:30"
   }
 ]

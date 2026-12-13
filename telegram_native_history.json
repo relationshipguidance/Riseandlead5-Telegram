@@ -2678,5 +2678,15 @@
     "pillar": "Leadership",
     "message_id": 306,
     "published_at": "2026-12-12T22:34:08.153801+05:30"
+  },
+  {
+    "key": "2026-12-13_morning_insight",
+    "date": "2026-12-13",
+    "slot": "08:00",
+    "format": "insight",
+    "topic": "accountability",
+    "pillar": "Leadership",
+    "message_id": 307,
+    "published_at": "2026-12-13T09:04:32.929379+05:30"
   }
 ]

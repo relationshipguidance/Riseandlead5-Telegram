@@ -2718,5 +2718,15 @@
     "pillar": "Career",
     "message_id": 311,
     "published_at": "2026-12-14T08:27:09.641030+05:30"
+  },
+  {
+    "key": "2026-12-14_framework",
+    "date": "2026-12-14",
+    "slot": "11:00",
+    "format": "framework",
+    "topic": "decision_quality",
+    "pillar": "Leadership",
+    "message_id": 313,
+    "published_at": "2026-12-14T23:14:24.851410+05:30"
   }
 ]

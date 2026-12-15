@@ -2738,5 +2738,15 @@
     "pillar": "Career",
     "message_id": 314,
     "published_at": "2026-12-15T11:00:34.783183+05:30"
+  },
+  {
+    "key": "2026-12-15_framework",
+    "date": "2026-12-15",
+    "slot": "11:00",
+    "format": "framework",
+    "topic": "strategic_thinking",
+    "pillar": "Leadership",
+    "message_id": 316,
+    "published_at": "2026-12-15T14:40:05.717129+05:30"
   }
 ]

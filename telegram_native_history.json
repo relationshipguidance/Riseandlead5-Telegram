@@ -2728,5 +2728,15 @@
     "pillar": "Leadership",
     "message_id": 313,
     "published_at": "2026-12-14T23:14:24.851410+05:30"
+  },
+  {
+    "key": "2026-12-15_morning_insight",
+    "date": "2026-12-15",
+    "slot": "08:00",
+    "format": "insight",
+    "topic": "professional_reputation",
+    "pillar": "Career",
+    "message_id": 314,
+    "published_at": "2026-12-15T11:00:34.783183+05:30"
   }
 ]

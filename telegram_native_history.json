@@ -2778,5 +2778,15 @@
     "pillar": "Career",
     "message_id": 319,
     "published_at": "2026-12-16T12:48:04.211461+05:30"
+  },
+  {
+    "key": "2026-12-16_executive_perspective",
+    "date": "2026-12-16",
+    "slot": "14:00",
+    "format": "perspective",
+    "topic": "workplace_reality",
+    "pillar": "Workplace Reality",
+    "message_id": 320,
+    "published_at": "2026-12-16T19:06:49.827713+05:30"
   }
 ]

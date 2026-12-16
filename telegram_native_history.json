@@ -2788,5 +2788,15 @@
     "pillar": "Workplace Reality",
     "message_id": 320,
     "published_at": "2026-12-16T19:06:49.827713+05:30"
+  },
+  {
+    "key": "2026-12-16_workplace_reality",
+    "date": "2026-12-16",
+    "slot": "17:30",
+    "format": "workplace",
+    "topic": "accountability",
+    "pillar": "Leadership",
+    "message_id": 321,
+    "published_at": "2026-12-16T21:45:30.062165+05:30"
   }
 ]

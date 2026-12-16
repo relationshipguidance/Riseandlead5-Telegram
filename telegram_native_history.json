@@ -2768,5 +2768,15 @@
     "pillar": "Leadership",
     "message_id": 318,
     "published_at": "2026-12-16T09:21:49.039650+05:30"
+  },
+  {
+    "key": "2026-12-16_framework",
+    "date": "2026-12-16",
+    "slot": "11:00",
+    "format": "framework",
+    "topic": "career_transition",
+    "pillar": "Career",
+    "message_id": 319,
+    "published_at": "2026-12-16T12:48:04.211461+05:30"
   }
 ]

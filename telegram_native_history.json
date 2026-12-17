@@ -2818,5 +2818,15 @@
     "pillar": "Leadership",
     "message_id": 323,
     "published_at": "2026-12-17T17:22:18.011482+05:30"
+  },
+  {
+    "key": "2026-12-17_executive_perspective",
+    "date": "2026-12-17",
+    "slot": "14:00",
+    "format": "perspective",
+    "topic": "focus",
+    "pillar": "Mindset",
+    "message_id": 324,
+    "published_at": "2026-12-17T20:47:22.898783+05:30"
   }
 ]

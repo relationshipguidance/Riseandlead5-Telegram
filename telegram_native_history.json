@@ -2808,5 +2808,15 @@
     "pillar": "Mindset",
     "message_id": 322,
     "published_at": "2026-12-17T14:09:27.185843+05:30"
+  },
+  {
+    "key": "2026-12-17_framework",
+    "date": "2026-12-17",
+    "slot": "11:00",
+    "format": "framework",
+    "topic": "decision_quality",
+    "pillar": "Leadership",
+    "message_id": 323,
+    "published_at": "2026-12-17T17:22:18.011482+05:30"
   }
 ]

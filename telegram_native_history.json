@@ -2868,5 +2868,15 @@
     "pillar": "Leadership",
     "message_id": 328,
     "published_at": "2026-12-18T20:43:26.841860+05:30"
+  },
+  {
+    "key": "2026-12-18_workplace_reality",
+    "date": "2026-12-18",
+    "slot": "17:30",
+    "format": "workplace",
+    "topic": "stakeholder_management",
+    "pillar": "Leadership",
+    "message_id": 329,
+    "published_at": "2026-12-18T22:37:23.334929+05:30"
   }
 ]

@@ -2878,5 +2878,15 @@
     "pillar": "Leadership",
     "message_id": 329,
     "published_at": "2026-12-18T22:37:23.334929+05:30"
+  },
+  {
+    "key": "2026-12-19_morning_insight",
+    "date": "2026-12-19",
+    "slot": "08:00",
+    "format": "insight",
+    "topic": "resilience",
+    "pillar": "Mindset",
+    "message_id": 330,
+    "published_at": "2026-12-19T13:43:07.385016+05:30"
   }
 ]

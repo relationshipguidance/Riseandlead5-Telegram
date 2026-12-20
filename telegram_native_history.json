@@ -2918,5 +2918,15 @@
     "pillar": "Mindset",
     "message_id": 333,
     "published_at": "2026-12-19T21:46:29.063656+05:30"
+  },
+  {
+    "key": "2026-12-20_morning_insight",
+    "date": "2026-12-20",
+    "slot": "08:00",
+    "format": "insight",
+    "topic": "decision_quality",
+    "pillar": "Leadership",
+    "message_id": 334,
+    "published_at": "2026-12-20T13:59:03.713065+05:30"
   }
 ]

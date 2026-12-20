@@ -2928,5 +2928,15 @@
     "pillar": "Leadership",
     "message_id": 334,
     "published_at": "2026-12-20T13:59:03.713065+05:30"
+  },
+  {
+    "key": "2026-12-20_framework",
+    "date": "2026-12-20",
+    "slot": "11:00",
+    "format": "framework",
+    "topic": "self_command",
+    "pillar": "Mindset",
+    "message_id": 335,
+    "published_at": "2026-12-20T16:33:13.829359+05:30"
   }
 ]

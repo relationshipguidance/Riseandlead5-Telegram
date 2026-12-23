@@ -3048,5 +3048,15 @@
     "pillar": "Career",
     "message_id": 346,
     "published_at": "2026-12-23T21:26:06.490182+05:30"
+  },
+  {
+    "key": "2026-12-23_workplace_reality",
+    "date": "2026-12-23",
+    "slot": "17:30",
+    "format": "workplace",
+    "topic": "resilience",
+    "pillar": "Mindset",
+    "message_id": 347,
+    "published_at": "2026-12-23T23:56:13.957067+05:30"
   }
 ]

@@ -3028,5 +3028,15 @@
     "pillar": "Leadership",
     "message_id": 344,
     "published_at": "2026-12-23T14:25:39.998713+05:30"
+  },
+  {
+    "key": "2026-12-23_framework",
+    "date": "2026-12-23",
+    "slot": "11:00",
+    "format": "framework",
+    "topic": "executive_presence",
+    "pillar": "Leadership",
+    "message_id": 345,
+    "published_at": "2026-12-23T18:06:44.392905+05:30"
   }
 ]

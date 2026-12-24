@@ -3088,5 +3088,15 @@
     "pillar": "Career",
     "message_id": 350,
     "published_at": "2026-12-24T21:21:25.114825+05:30"
+  },
+  {
+    "key": "2026-12-24_workplace_reality",
+    "date": "2026-12-24",
+    "slot": "17:30",
+    "format": "workplace",
+    "topic": "recognition",
+    "pillar": "Career",
+    "message_id": 351,
+    "published_at": "2026-12-24T23:35:04.654813+05:30"
   }
 ]

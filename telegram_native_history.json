@@ -3078,5 +3078,15 @@
     "pillar": "Leadership",
     "message_id": 349,
     "published_at": "2026-12-24T18:14:17.141860+05:30"
+  },
+  {
+    "key": "2026-12-24_executive_perspective",
+    "date": "2026-12-24",
+    "slot": "14:00",
+    "format": "perspective",
+    "topic": "visibility",
+    "pillar": "Career",
+    "message_id": 350,
+    "published_at": "2026-12-24T21:21:25.114825+05:30"
   }
 ]

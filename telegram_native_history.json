@@ -3128,5 +3128,15 @@
     "pillar": "Career",
     "message_id": 354,
     "published_at": "2026-12-25T21:24:42.319462+05:30"
+  },
+  {
+    "key": "2026-12-25_workplace_reality",
+    "date": "2026-12-25",
+    "slot": "17:30",
+    "format": "workplace",
+    "topic": "communication",
+    "pillar": "Leadership",
+    "message_id": 355,
+    "published_at": "2026-12-25T23:36:13.846172+05:30"
   }
 ]

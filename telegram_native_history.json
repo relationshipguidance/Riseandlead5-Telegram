@@ -3108,5 +3108,15 @@
     "pillar": "Career",
     "message_id": 352,
     "published_at": "2026-12-25T14:45:00.374243+05:30"
+  },
+  {
+    "key": "2026-12-25_framework",
+    "date": "2026-12-25",
+    "slot": "11:00",
+    "format": "framework",
+    "topic": "visibility",
+    "pillar": "Career",
+    "message_id": 353,
+    "published_at": "2026-12-25T18:01:45.345089+05:30"
   }
 ]

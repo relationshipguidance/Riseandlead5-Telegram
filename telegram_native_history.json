@@ -3098,5 +3098,15 @@
     "pillar": "Career",
     "message_id": 351,
     "published_at": "2026-12-24T23:35:04.654813+05:30"
+  },
+  {
+    "key": "2026-12-25_morning_insight",
+    "date": "2026-12-25",
+    "slot": "08:00",
+    "format": "insight",
+    "topic": "promotion_readiness",
+    "pillar": "Career",
+    "message_id": 352,
+    "published_at": "2026-12-25T14:45:00.374243+05:30"
   }
 ]

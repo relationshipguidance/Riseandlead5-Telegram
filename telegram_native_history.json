@@ -3158,5 +3158,15 @@
     "pillar": "Career",
     "message_id": 357,
     "published_at": "2026-12-26T17:23:25.208536+05:30"
+  },
+  {
+    "key": "2026-12-26_executive_perspective",
+    "date": "2026-12-26",
+    "slot": "14:00",
+    "format": "perspective",
+    "topic": "decision_quality",
+    "pillar": "Leadership",
+    "message_id": 358,
+    "published_at": "2026-12-26T20:35:55.195918+05:30"
   }
 ]

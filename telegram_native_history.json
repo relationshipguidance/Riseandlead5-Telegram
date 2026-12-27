@@ -3188,5 +3188,15 @@
     "pillar": "Career",
     "message_id": 360,
     "published_at": "2026-12-27T14:33:48.443103+05:30"
+  },
+  {
+    "key": "2026-12-27_framework",
+    "date": "2026-12-27",
+    "slot": "11:00",
+    "format": "framework",
+    "topic": "focus",
+    "pillar": "Mindset",
+    "message_id": 361,
+    "published_at": "2026-12-27T17:29:29.882861+05:30"
   }
 ]

@@ -3178,5 +3178,15 @@
     "pillar": "Leadership",
     "message_id": 359,
     "published_at": "2026-12-26T22:38:48.847218+05:30"
+  },
+  {
+    "key": "2026-12-27_morning_insight",
+    "date": "2026-12-27",
+    "slot": "08:00",
+    "format": "insight",
+    "topic": "visibility",
+    "pillar": "Career",
+    "message_id": 360,
+    "published_at": "2026-12-27T14:33:48.443103+05:30"
   }
 ]

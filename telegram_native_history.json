@@ -3218,5 +3218,15 @@
     "pillar": "Leadership",
     "message_id": 363,
     "published_at": "2026-12-27T23:08:11.296427+05:30"
+  },
+  {
+    "key": "2026-12-28_morning_insight",
+    "date": "2026-12-28",
+    "slot": "08:00",
+    "format": "insight",
+    "topic": "difficult_conversations",
+    "pillar": "Leadership",
+    "message_id": 364,
+    "published_at": "2026-12-28T15:30:09.000875+05:30"
   }
 ]

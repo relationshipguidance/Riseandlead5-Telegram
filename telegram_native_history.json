@@ -3238,5 +3238,15 @@
     "pillar": "Career",
     "message_id": 365,
     "published_at": "2026-12-28T20:14:43.933996+05:30"
+  },
+  {
+    "key": "2026-12-29_morning_insight",
+    "date": "2026-12-29",
+    "slot": "08:00",
+    "format": "insight",
+    "topic": "self_command",
+    "pillar": "Mindset",
+    "message_id": 366,
+    "published_at": "2026-12-29T15:16:56.232537+05:30"
   }
 ]

@@ -3248,5 +3248,15 @@
     "pillar": "Mindset",
     "message_id": 366,
     "published_at": "2026-12-29T15:16:56.232537+05:30"
+  },
+  {
+    "key": "2026-12-29_framework",
+    "date": "2026-12-29",
+    "slot": "11:00",
+    "format": "framework",
+    "topic": "stakeholder_management",
+    "pillar": "Leadership",
+    "message_id": 367,
+    "published_at": "2026-12-29T19:22:27.930921+05:30"
   }
 ]

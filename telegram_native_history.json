@@ -3278,5 +3278,15 @@
     "pillar": "Leadership",
     "message_id": 369,
     "published_at": "2026-12-30T15:08:33.215023+05:30"
+  },
+  {
+    "key": "2026-12-30_framework",
+    "date": "2026-12-30",
+    "slot": "11:00",
+    "format": "framework",
+    "topic": "confidence",
+    "pillar": "Mindset",
+    "message_id": 370,
+    "published_at": "2026-12-30T18:34:32.642780+05:30"
   }
 ]

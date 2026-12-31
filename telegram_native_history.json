@@ -3298,5 +3298,15 @@
     "pillar": "Leadership",
     "message_id": 371,
     "published_at": "2026-12-30T21:55:24.093544+05:30"
+  },
+  {
+    "key": "2026-12-31_morning_insight",
+    "date": "2026-12-31",
+    "slot": "08:00",
+    "format": "insight",
+    "topic": "focus",
+    "pillar": "Mindset",
+    "message_id": 372,
+    "published_at": "2026-12-31T15:08:36.306778+05:30"
   }
 ]

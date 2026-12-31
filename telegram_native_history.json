@@ -3318,5 +3318,15 @@
     "pillar": "Mindset",
     "message_id": 373,
     "published_at": "2026-12-31T18:54:28.681470+05:30"
+  },
+  {
+    "key": "2026-12-31_executive_perspective",
+    "date": "2026-12-31",
+    "slot": "14:00",
+    "format": "perspective",
+    "topic": "strategic_thinking",
+    "pillar": "Leadership",
+    "message_id": 374,
+    "published_at": "2026-12-31T22:09:17.285088+05:30"
   }
 ]

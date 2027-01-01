@@ -3338,5 +3338,15 @@
     "pillar": "Workplace Reality",
     "message_id": 375,
     "published_at": "2027-01-01T15:27:14.195810+05:30"
+  },
+  {
+    "key": "2027-01-01_framework",
+    "date": "2027-01-01",
+    "slot": "11:00",
+    "format": "framework",
+    "topic": "promotion_readiness",
+    "pillar": "Career",
+    "message_id": 376,
+    "published_at": "2027-01-01T19:24:03.794261+05:30"
   }
 ]

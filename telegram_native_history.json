@@ -3348,5 +3348,15 @@
     "pillar": "Career",
     "message_id": 376,
     "published_at": "2027-01-01T19:24:03.794261+05:30"
+  },
+  {
+    "key": "2027-01-01_executive_perspective",
+    "date": "2027-01-01",
+    "slot": "14:00",
+    "format": "perspective",
+    "topic": "professional_reputation",
+    "pillar": "Career",
+    "message_id": 377,
+    "published_at": "2027-01-01T22:22:24.155659+05:30"
   }
 ]

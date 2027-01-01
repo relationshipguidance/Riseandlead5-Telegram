@@ -3328,5 +3328,15 @@
     "pillar": "Leadership",
     "message_id": 374,
     "published_at": "2026-12-31T22:09:17.285088+05:30"
+  },
+  {
+    "key": "2027-01-01_morning_insight",
+    "date": "2027-01-01",
+    "slot": "08:00",
+    "format": "insight",
+    "topic": "workplace_reality",
+    "pillar": "Workplace Reality",
+    "message_id": 375,
+    "published_at": "2027-01-01T15:27:14.195810+05:30"
   }
 ]

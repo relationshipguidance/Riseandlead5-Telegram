@@ -3368,5 +3368,15 @@
     "pillar": "Leadership",
     "message_id": 378,
     "published_at": "2027-01-02T14:54:14.834215+05:30"
+  },
+  {
+    "key": "2027-01-02_framework",
+    "date": "2027-01-02",
+    "slot": "11:00",
+    "format": "framework",
+    "topic": "influence",
+    "pillar": "Leadership",
+    "message_id": 379,
+    "published_at": "2027-01-02T18:04:30.287212+05:30"
   }
 ]
